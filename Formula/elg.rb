@@ -2,25 +2,25 @@
 class Elg < Formula
   desc "Unofficial CLI for GleSYS email hosting, DNS and servers"
   homepage "https://github.com/activout/elg"
-  version "0.3.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/activout/elg/releases/download/v0.3.0/elg_v0.3.0_darwin_arm64.tar.gz"
-      sha256 "c81163aa8ad2383b59ee865722b3329d6d903956e8f985bc32d6825fc36145d8"
+      url "https://github.com/activout/elg/releases/download/v0.5.0/elg_v0.5.0_darwin_arm64.tar.gz"
+      sha256 "0073d6df30edeafd41ff69a7885888d0cca39eb11c616eee2887ac0ed47321ff"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/activout/elg/releases/download/v0.3.0/elg_v0.3.0_linux_arm64.tar.gz"
-      sha256 "febb49ccc8b6bb1f02e84412711267b86ee1eec870704d864c72178119e98926"
+      url "https://github.com/activout/elg/releases/download/v0.5.0/elg_v0.5.0_linux_arm64.tar.gz"
+      sha256 "4bfc4c4f12bb48327fabe516edc16a52e63aec6be817f1ba2d28e2c8f787daf6"
     end
     on_intel do
-      url "https://github.com/activout/elg/releases/download/v0.3.0/elg_v0.3.0_linux_amd64.tar.gz"
-      sha256 "8b398c7e7b06e48a8f7a4f86095e90edceb86e469e30c6273a243bcc2cede7d1"
+      url "https://github.com/activout/elg/releases/download/v0.5.0/elg_v0.5.0_linux_amd64.tar.gz"
+      sha256 "8e0c1fe084c55b276c7dadc076a13c914c75d7d1e3f7eb129438c5d8252faf5d"
     end
   end
 
